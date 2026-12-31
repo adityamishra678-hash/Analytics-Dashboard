@@ -2,7 +2,7 @@
 
 Interactive dashboards and web apps for manufacturing, materials engineering and business decisions, built with Google Apps Script.
 
-**Live portfolio:** https://adityamishra678-hash.github.io
+**Live portfolio:** https://adityamishra678-hash.github.io/Analytics-Dashboard/
 
 ## Root cause and process analysis
 
